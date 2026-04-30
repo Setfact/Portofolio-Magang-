@@ -1,0 +1,37 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-heading: "Poppins", sans-serif;
+  
+  --color-primary: #03045E;
+  --color-secondary: #0077B6;
+  --color-accent: #00B4D8;
+  --color-soft-accent: #90E0EF;
+  --color-bg-soft: #CAF0F8;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply bg-white text-slate-900 font-sans antialiased;
+  }
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-heading font-semibold tracking-tight;
+  }
+}
+
+.gradient-soft {
+  background: linear-gradient(135deg, #FFFFFF 0%, #CAF0F8 100%);
+}
+
+.glass-card {
+  @apply bg-white/80 backdrop-blur-sm border border-white/20 shadow-sm transition-all duration-300;
+}
+
+.glass-card:hover {
+  @apply shadow-md border-soft-accent/50;
+}
